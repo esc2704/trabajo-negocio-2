@@ -22,7 +22,7 @@
 
 ## Sobre el proyecto
 
-Segunda entrega de teoría de **Inteligencia de Negocio**. Buscamos canciones con características
+La idea de este proyecto es buscar canciones con características
 musicales atípicas usando **Isolation Forest** y **Local Outlier Factor**, sin mirar la popularidad,
 y después comprobamos si esas canciones son más o menos populares que el resto.
 
@@ -38,7 +38,7 @@ y después comprobamos si esas canciones son más o menos populares que el resto
 
 Tras eliminar registros corruptos y géneros no representativos, y unir los duplicados de una misma
 pista en varios géneros, quedan **84.168 canciones únicas**. La popularidad (0–100) se reserva para el
-final; se considera *alta popularidad* el percentil 90.
+final. Se considera *alta popularidad* el percentil 90.
 
 <p align="center">
   <img src="assets/popularidad.png" alt="Distribución de la popularidad" width="70%">
