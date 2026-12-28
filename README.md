@@ -34,7 +34,7 @@ y después comprobamos si esas canciones son más o menos populares que el resto
 ## El dataset
 
 [**Spotify Tracks Dataset**](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
-(Maharshi Pandya, Kaggle): ~114.000 registros de 114 géneros con metadatos y características de audio.
+(Maharshi Pandya, Kaggle): ~114.000 registros de 114 géneros con metadatos y características de audio (supuestamente calculadas por Spotify).
 
 Tras eliminar registros corruptos y géneros no representativos, y unir los duplicados de una misma
 pista en varios géneros, quedan **84.168 canciones únicas**. La popularidad (0–100) se reserva para el
