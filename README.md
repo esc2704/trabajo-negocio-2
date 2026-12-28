@@ -7,18 +7,18 @@
   <p align="center">
     ¿Las canciones raras son menos populares? Detección de anomalías sobre ~84.000 pistas de Spotify.
     <br />
-    <a href="#-el-dataset">Dataset</a>
+    <a href="#el-dataset">Dataset</a>
     ·
-    <a href="#-variables">Variables</a>
+    <a href="#variables">Variables</a>
     ·
-    <a href="#-resultados">Resultados</a>
+    <a href="#resultados">Resultados</a>
     ·
-    <a href="#-cómo-ejecutarlo">Ejecutar</a>
+    <a href="#cómo-ejecutarlo">Ejecutar</a>
   </p>
 </p>
 
 
-## 🎧 Sobre el proyecto
+## Sobre el proyecto
 
 Segunda entrega de teoría de **Inteligencia de Negocio**. Buscamos canciones con características
 musicales atípicas usando **Isolation Forest** y **Local Outlier Factor**, sin mirar la popularidad,
@@ -26,10 +26,10 @@ y después comprobamos si esas canciones son más o menos populares que el resto
 
 | Fase | Cuaderno | Qué hace |
 | :--: | -------- | -------- |
-| 1️⃣ | [`Fase_1_Preparacion_Exploracion_Spotify.ipynb`](Fase_1_Preparacion_Exploracion_Spotify.ipynb) | Limpieza, consolidación por canción y exploración |
-| 2️⃣ | [`Fase_2_Deteccion_Anomalias_Spotify.ipynb`](Fase_2_Deteccion_Anomalias_Spotify.ipynb) | Detección de anomalías y relación con la popularidad |
+| 1 | [`Fase_1_Preparacion_Exploracion_Spotify.ipynb`](Fase_1_Preparacion_Exploracion_Spotify.ipynb) | Limpieza, consolidación por canción y exploración |
+| 2 | [`Fase_2_Deteccion_Anomalias_Spotify.ipynb`](Fase_2_Deteccion_Anomalias_Spotify.ipynb) | Detección de anomalías y relación con la popularidad |
 
-## 📦 El dataset
+## El dataset
 
 [**Spotify Tracks Dataset**](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
 (Maharshi Pandya, Kaggle): ~114.000 registros de 114 géneros con metadatos y características de audio.
@@ -42,7 +42,7 @@ final; se considera *alta popularidad* el percentil 90.
   <img src="assets/popularidad.png" alt="Distribución de la popularidad" width="70%">
 </p>
 
-## 📊 Variables
+## Variables
 
 El detector usa 12 características: `duration_ms` (en log), `danceability`, `energy`, `loudness`,
 `tempo`, `speechiness`, `acousticness`, `instrumentalness`, `liveness`, `valence`, `explicit` y `mode`.
@@ -52,7 +52,7 @@ El detector usa 12 características: `duration_ms` (en log), `danceability`, `en
   <img src="assets/variables_binarias.png" alt="Variables binarias" width="90%">
 </p>
 
-## 🔍 Resultados
+## Resultados
 
 Se marca como atípico el **10 %** de canciones con mayor consenso entre los dos detectores (8.418 pistas).
 
@@ -61,17 +61,18 @@ Se marca como atípico el **10 %** de canciones con mayor consenso entre los dos
 | Popularidad mediana | **25,5** | **34** |
 | % con alta popularidad | 7,85 % | 10,43 % |
 
-- 📉 Las canciones atípicas tienen **8,5 puntos menos** de popularidad mediana (Mann–Whitney, p ≈ 10⁻⁶⁸), aunque el efecto es pequeño (r = −0,12).
-- 🎚️ Cuanto más rara es una canción, menos popular: la popularidad mediana cae de 38 a 25,5 entre el decil menos y el más raro.
-- 🎼 Ese efecto **desaparece al medir la rareza dentro de cada género**: la diferencia se explica sobre todo por el género, no por la rareza en sí.
-- 🎹 Las atípicas son más instrumentales, acústicas y habladas, y menos enérgicas, bailables y alegres.
+- Las canciones atípicas tienen **8,5 puntos menos** de popularidad mediana (Mann–Whitney, p ≈ 10⁻⁶⁸), aunque el efecto es pequeño (r = −0,12).
+- Cuanto más rara es una canción, menos popular: la popularidad mediana cae de 38 a 25,5 entre el decil menos y el más raro.
+- Ese efecto **desaparece al medir la rareza dentro de cada género**: la diferencia se explica sobre todo por el género, no por la rareza en sí.
+- Las atípicas son más instrumentales, acústicas y habladas, y menos enérgicas, bailables y alegres.
 
 <p align="center">
+  <img src="assets/popularidad_grupo.png" alt="Popularidad por grupo y rareza frente a popularidad" width="90%">
   <img src="assets/deciles.png" alt="Popularidad por decil de rareza" width="90%">
   <img src="assets/perfil_atipicas.png" alt="Perfil de las canciones atípicas" width="70%">
 </p>
 
-## 🚀 Cómo ejecutarlo
+## Cómo ejecutarlo
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
