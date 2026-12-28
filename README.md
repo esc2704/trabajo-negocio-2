@@ -5,7 +5,9 @@
   <br>Anomalías en Spotify
 </h1>
   <p align="center">
-    ¿Las canciones raras son menos populares? Detección de anomalías sobre ~84.000 pistas de Spotify.
+    ¿Las canciones raras son menos populares? 
+    <br />
+    Detección de anomalías sobre ~84.000 canciones de Spotify.
     <br />
     <a href="#el-dataset">Dataset</a>
     ·
@@ -54,7 +56,7 @@ El detector usa 12 características: `duration_ms` (en log), `danceability`, `en
 
 ## Resultados
 
-Se marca como atípico el **10 %** de canciones con mayor consenso entre los dos detectores (8.418 pistas).
+Se marca como atípico el **10 %** de canciones con mayor consenso entre los dos detectores (8.418 canciones).
 
 | | Atípicas | Normales |
 | --- | :---: | :---: |
